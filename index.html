@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Notepad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="unsupported" class="banner hidden">
+    Speech recognition is not supported. Use Chrome or Edge.
+  </div>
+  <div id="error" class="banner hidden" role="alert"></div>
+
+  <main>
+    <button type="button" id="micBtn" aria-label="Tap to speak">Tap to speak</button>
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <section aria-label="Notes">
+      <div id="notesToolbar" class="toolbar">
+        <button type="button" id="readAllBtn">Read all</button>
+      </div>
+      <ul id="notesList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

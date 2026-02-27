@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+.banner {
+  width: 100%;
+  max-width: 32rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.banner:not(.hidden) {
+  background: #3d1f1f;
+  color: #f0a0a0;
+}
+
+.hidden {
+  display: none;
+}
+
+main {
+  width: 100%;
+  max-width: 32rem;
+}
+
+#micBtn {
+  width: 100%;
+  min-height: 120px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: 2px solid #444;
+  border-radius: 12px;
+  background: #2a2a2a;
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+#micBtn:hover {
+  background: #333;
+  border-color: #555;
+}
+
+#micBtn.listening {
+  background: #2a3d2a;
+  border-color: #4a7c4a;
+  color: #a0e0a0;
+}
+
+.status {
+  margin: 0.75rem 0;
+  min-height: 1.5em;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.toolbar {
+  margin-bottom: 0.5rem;
+}
+
+#readAllBtn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: #b0b0b0;
+  cursor: pointer;
+}
+
+#readAllBtn:hover {
+  background: #333;
+  color: #e0e0e0;
+}
+
+#notesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.note {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  background: #252525;
+  border-radius: 8px;
+  border-left: 3px solid #4a7c4a;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.note-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.note-read {
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: #a0c0a0;
+  cursor: pointer;
+}
+
+.note-read:hover {
+  background: #404040;
+}
+
+#notesList:empty::after {
+  content: "No notes yet. Tap the button and speak.";
+  display: block;
+  color: #666;
+  font-size: 0.9rem;
+  padding: 1rem 0;
+}
