@@ -13,12 +13,17 @@
   <div id="error" class="banner hidden" role="alert"></div>
 
   <main>
+    <h1 class="app-title">Voice Notepad</h1>
+    <p class="app-tagline">Hands-free notes. Tap once to speak.</p>
+
     <button type="button" id="micBtn" aria-label="Tap to speak">Tap to speak</button>
     <p id="status" class="status" aria-live="polite"></p>
+    <p id="interim" class="interim" aria-live="polite"></p>
 
     <section aria-label="Notes">
       <div id="notesToolbar" class="toolbar">
         <button type="button" id="readAllBtn">Read all</button>
+        <button type="button" id="readLastBtn">Read last</button>
       </div>
       <ul id="notesList"></ul>
     </section>
